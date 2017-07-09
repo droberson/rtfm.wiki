@@ -14,10 +14,10 @@ High-level overview:
 * Get a server at Kimsufi or another provider that gives you actual hardware OR lets you run nested VMs.
 * I used Ubuntu 16.04 for the host machine, but other Linux distros work just as well. The install process will be roughly the same, but package tools and other specifics will be different. I've ran this setup on FreeBSD as well on a personal workstation and the results were as good as I'd hoped.
 * I had to get rid of the Kimsufi patched kernel in order to compile the Virtualbox kernel modules:
-* # apt update && apt upgrade && apt install linux-generic linux-generic headers
-* # change GRUB_DEFAULT=0 to GRUB_DEFAULT=1 in /etc/defaults/grub (or whatever entry in grub corresponds to the correct kernel!!)
-* # update-grub
-* # reboot
+* apt update && apt upgrade && apt install linux-generic linux-generic headers
+* change GRUB_DEFAULT=0 to GRUB_DEFAULT=1 in /etc/defaults/grub (or whatever entry in grub corresponds to the correct kernel!!)
+* update-grub
+* reboot
 * At this point, your kernel should be something like: 4.4.0-83-generic after it has been rebooted. Check this with 'uname -r'
 
 Next, you will need to install Virtualbox:
